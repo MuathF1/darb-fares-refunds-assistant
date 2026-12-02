@@ -32,4 +32,4 @@ In the saved run, the Python refund rules passed 15 of 15 test cases. The assist
 
 This project was developed as part of Building Applications on Language Models (AE-203) at SDAIA Academy.
 
-[Course repository on GitHub](https://github.com/SDAIAAcademy/ae-203)
+[SDAIA ACADEMY GitHub]([https://github.com/SDAIAAcademy/ae-203](https://github.com/SDAIAAcademy))
